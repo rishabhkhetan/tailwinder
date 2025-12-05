@@ -1,0 +1,6 @@
+
+[
+  { "id": "ORD001", "buyerName": "Retailer A", "status": "PENDING" },
+  { "id": "ORD002", "buyerName": "Retailer B", "status": "PENDING" },
+  { "id": "ORD003", "buyerName": "Retailer C", "status": "CONFIRMED" }
+]
